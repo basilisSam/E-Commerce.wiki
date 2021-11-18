@@ -23,4 +23,4 @@ Rules:
 * Pull requests should contain the GitHub issue (if there is one).
 * I (or any other contributor) will probably review the PR in order to be migrated to the main branch.
 * The owner of the PR is responsible for merging the PR and removing the branch.
-* We use Merging instead of Rebasing.
+* We use Merging.
